@@ -1,6 +1,6 @@
 # Health Bar System in Unity 2D
 
-![HealthBarSystem](https://res.cloudinary.com/dbwepom1j/image/upload/v1792717292/53c61863-d0c1-4099-ba9e-ba6f4e541a5b.png)
+![health-bar-system](https://github.com/user-attachments/assets/7ac1386d-9063-4e20-b465-95bbc3e3a1a1)
 
 ## A basic health bar made in Unity 2D
 
